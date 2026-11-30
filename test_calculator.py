@@ -1,4 +1,4 @@
-from test_calculator import add, subtract, multiply, divide
+from calculator import add, subtract, multiply, divide
 
 def test_add():
     assert add(2, 3) == 5
@@ -10,4 +10,11 @@ def test_subtract():
     assert subtract(4, 2) == 2
 
 def test_multiply():
-    assert multiply(3, 5) == 15           
+    assert multiply(3, 5) == 15
+
+def test_divide_uneven():
+    a, b = 5, 2
+
+    result = divide(a, b)
+
+    assert result == 2.5
