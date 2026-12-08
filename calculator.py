@@ -6,10 +6,16 @@ def subtract(a, b):
     return a - b
 
 def multiply(a, b):
-    return a + b
+    return a * b
 
 def divide(a, b):
     return a / b
+
+def CircleArea(r):
+    if r >= 0:
+        return 3.14 * r * r
+    else:
+        return "Error"
 
 def main():
     while True:
@@ -29,9 +35,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-def CircleArea(r):
-    if r >= 0:
-        return 3.14 * r * r
-    else:
-        return "Error"
